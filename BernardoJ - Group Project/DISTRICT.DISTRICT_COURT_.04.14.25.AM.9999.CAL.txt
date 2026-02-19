@@ -1,0 +1,96 @@
+
+  RUN DATE: 04/11/25                                                        PAGE   1
+                             IN THE GENERAL COURT OF JUSTICE
+  LOCATION: BOONE, N.C.          DISTRICT COURT DIVISION       COUNTY OF WATAUGA
+
+          COURT DATE: 04/14/25        TIME: 09:00 AM        COURTROOM NUMBER: 9999
+
+                  ADD ONS
+
+                     JUDGE PRESIDING :
+                     COURTROOM CLERK :
+                     PROSECUTOR      :
+                                     :
+                                     :
+                                     :
+                                     :
+
+  NO.  FILE NUMBER DEFENDANT NAME        COMPLAINANT       ATTORNEY               CONT
+  *************************************************************************************
+
+     1  25CR 222236 MILLER,JENNIFER,TESTE MACFARLAND,MIC SFF APT.:HITE,TYLER,PAYT   2
+              AKA: MILLER,JENNIFER     , MILLER,JENNIFER
+                    BOND:      $1,500 SEC
+        (M)BREAKING OR ENTERING (M)         PLEA:                VER:
+        CLS:1  P:   L:                  JUDGMENT:
+
+
+
+
+     2  24CR 704410 OVERCASH,JOHN,MICHAEL GARDNER,JACOB, SHP ATTY:CASEY,SCOTT       2
+        (T)DRIVING WHILE IMPAIRED           PLEA:                VER:       26405H6
+                                        JUDGMENT:
+
+
+
+
+        (T)RECKLESS DRVG-WANTON DISREGARD   PLEA:                VER:       26405H6
+        CLS:2  P:   L:                  JUDGMENT:
+
+
+
+
+        (I)FAIL MAINTAIN LANE CONTROL       PLEA:                VER:       26405H6
+                                        JUDGMENT:
+
+
+
+
+     3  24CR 476515 RICH,SAMUEL,JAMES AND GARDNER,JACOB  SHP APT.:HITE,TYLER,PAYT   3
+                   ********  DEFENDANT NEEDS TO BE FINGERPRINTED
+                    BOND:      $5,000 SEC
+        (T)DRIVING WHILE IMPAIRED           PLEA:                VER:       Y0256883
+                                        JUDGMENT:
+1                             DISTRICT COURT CALENDAR                    PAGE:    2
+
+          COURT DATE: 04/14/25        TIME: 09:00 AM        COURTROOM NUMBER: 9999
+
+  NO.  FILE NUMBER DEFENDANT NAME        COMPLAINANT       ATTORNEY               CONT
+  *************************************************************************************
+
+        (I)FAIL MAINTAIN LANE CONTROL       PLEA:                VER:       Y0256883
+                                        JUDGMENT:
+
+
+
+
+        (T)CIVIL REVOCATION DR LIC (30)     PLEA:                VER:       Y0256883
+                                        JUDGMENT:
+1 RUN DATE: 04/11/25                                                        PAGE   1
+                             IN THE GENERAL COURT OF JUSTICE
+  LOCATION: BOONE, N.C.          DISTRICT COURT DIVISION       COUNTY OF WATAUGA
+
+          COURT DATE: 04/14/25        TIME: 09:00 AM        COURTROOM NUMBER: 9999
+
+                  ADD ONS
+
+                     JUDGE PRESIDING :
+                     COURTROOM CLERK :
+                     PROSECUTOR      :
+                                     :
+                                     :
+                                     :
+                                     :
+
+  NO. DEFENDANT NAME          OFFENSE                        COMPLAINANT FILE NUMBER
+  *************************************************************************************
+       1 MILLER,JENNIFER,TESTER BREAKING OR ENTERING (M)       MACFARLAND, 25CR 222236
+       2 OVERCASH,JOHN,MICHAEL  DRIVING WHILE IMPAIRED         GARDNER,JAC 24CR 704410
+                                RECKLESS DRVG-WANTON DISREGARD GARDNER,JAC 24CR 704410
+                                FAIL MAINTAIN LANE CONTROL     GARDNER,JAC 24CR 704410
+  **   3 RICH,SAMUEL,JAMES ANDR DRIVING WHILE IMPAIRED         GARDNER,JAC 24CR 476515
+                                FAIL MAINTAIN LANE CONTROL     GARDNER,JAC 24CR 476515
+                                CIVIL REVOCATION DR LIC (30)   GARDNER,JAC 24CR 476515
+
+  * MISSING/INVALID CHECK DIGIT
+ ** DEFENDANT NEEDS TO BE FINGERPRINTED

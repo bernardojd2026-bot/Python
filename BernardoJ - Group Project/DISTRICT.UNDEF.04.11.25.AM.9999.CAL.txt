@@ -1,0 +1,81 @@
+
+  RUN DATE: 04/10/25                                                        PAGE   1
+                             IN THE GENERAL COURT OF JUSTICE
+  LOCATION: BOONE, N.C.          DISTRICT COURT DIVISION       COUNTY OF WATAUGA
+
+          COURT DATE: 04/11/25        TIME: 09:00 AM        COURTROOM NUMBER: 9999
+
+                  ADD ONS
+
+                     JUDGE PRESIDING :
+                     COURTROOM CLERK :
+                     PROSECUTOR      :
+                                     :
+                                     :
+                                     :
+                                     :
+
+  NO.  FILE NUMBER DEFENDANT NAME        COMPLAINANT       ATTORNEY               CONT
+  *************************************************************************************
+
+     1  25CR 274378 ELIZONDO,NICOLAS,ANDR WAGONER,BLAINE BPD APT.:RADFORD,BRANDON
+                   ********  DEFENDANT NEEDS TO BE FINGERPRINTED
+                    BOND:        $500 SEC
+        (M)SECOND DEGREE TRESPASS           PLEA:                VER:
+        CLS:3  P:   L:                  JUDGMENT:
+
+
+
+
+     2  25CR 274387 ELIZONDO,NICOLAS,ANDR WAGONER,BLAINE BPD APT.:RADFORD,BRANDON
+                   ********  DEFENDANT NEEDS TO BE FINGERPRINTED
+                    BOND:      $1,000 SEC
+        (M)MISDEMEANOR LARCENY              PLEA:                VER:
+        CLS:1  P:   L:                  JUDGMENT:
+
+
+
+
+     3  25CR 276590 LAWS,DWAYNE,EDWARD    DUNCAN,MACKENZ SFF APT.:MORGAN,BRIAN,SC   1
+                    BOND:     $25,000 SEC
+        (F)EXTRADITION/FUGITIVE OTH STATE   PLEA:                VER:
+                                        JUDGMENT:                           ADA: ADA
+
+
+
+
+     4  25CR 700688 SANTANA-DIAZ,IRANDY   CROUCH,JOE,M   SHP ATTY:SLUDER,CURTIS,A   1
+        (T)SPEEDING                084/55   PLEA:                VER:       40383H4
+        CLS:3  P:   L:                  JUDGMENT:
+
+
+
+
+        (T)RECKLESS DRIVING TO ENDANGER     PLEA:                VER:       40383H4
+        CLS:2  P:   L:                  JUDGMENT:
+1 RUN DATE: 04/10/25                                                        PAGE   1
+                             IN THE GENERAL COURT OF JUSTICE
+  LOCATION: BOONE, N.C.          DISTRICT COURT DIVISION       COUNTY OF WATAUGA
+
+          COURT DATE: 04/11/25        TIME: 09:00 AM        COURTROOM NUMBER: 9999
+
+                  ADD ONS
+
+                     JUDGE PRESIDING :
+                     COURTROOM CLERK :
+                     PROSECUTOR      :
+                                     :
+                                     :
+                                     :
+                                     :
+
+  NO. DEFENDANT NAME          OFFENSE                        COMPLAINANT FILE NUMBER
+  *************************************************************************************
+  **   1 ELIZONDO,NICOLAS,ANDRE SECOND DEGREE TRESPASS         WAGONER,BLA 25CR 274378
+  **   2 ELIZONDO,NICOLAS,ANDRE MISDEMEANOR LARCENY            WAGONER,BLA 25CR 274387
+       3 LAWS,DWAYNE,EDWARD     EXTRADITION/FUGITIVE OTH STATE DUNCAN,MACK 25CR 276590
+       4 SANTANA-DIAZ,IRANDY    SPEEDING                084/55 CROUCH,JOE, 25CR 700688
+                                RECKLESS DRIVING TO ENDANGER   CROUCH,JOE, 25CR 700688
+
+  * MISSING/INVALID CHECK DIGIT
+ ** DEFENDANT NEEDS TO BE FINGERPRINTED
